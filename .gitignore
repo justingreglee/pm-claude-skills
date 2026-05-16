@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Editor / IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# Secrets / local env (safety net — never commit these)
+.env
+.env.*
+*.pem
+*.key
